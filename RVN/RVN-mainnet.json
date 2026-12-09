@@ -1,15 +1,15 @@
 {
   "chain": "RVN",
   "mode": "mainnet",
-  "blocks": 4658746,
-  "blockhash": "00000000000b1f30874962d1ccbf0131519bb7d654dd56fe1c2ab9f8d50a3582",
-  "updated": "2026-12-08T00:52:10Z",
-  "bytes": 34724752864,
+  "blocks": 4660191,
+  "blockhash": "0000000000021fb6bc33944d28d04cf14f32b108877b5a0e432c389b82814c44",
+  "updated": "2026-12-09T00:51:38Z",
+  "bytes": 34727376089,
   "parts": [
     {
-      "cid": "QmRFcTd6pWQypZKwduDEr86aMJepJ8w8wZLDBu6ACyHff7",
-      "bytes": 2082731528,
-      "sha256": "8fe5eb0cb81514f7d5fe11eae05587e42bf8c0bf2f186b2375d961cad5cf9fb1"
+      "cid": "QmaZaqrFiXLKTbijtd2kNFhtyUhV6y7KhEbG7t82pTKMr2",
+      "bytes": 2082731690,
+      "sha256": "99b4888007c2f1fdb08e7521d38151a8cf596549fd10f0c7e4ed03de53a54109"
     },
     {
       "cid": "QmdrKDzyj1TW6AhtFwPKhkAczhCpjZ5Q7iBRisZPrqu9J8",
@@ -77,9 +77,9 @@
       "sha256": "d94c6aedf6641af1988051296efb20f875613f9fef789e19d2c59e00b999a9d1"
     },
     {
-      "cid": "Qma1jau9AeCEjQR2zXF1VoKY54gehtai4P4BaDsGiEZNy4",
-      "bytes": 2013310254,
-      "sha256": "0f0821eff1b8127f9c762f096d71d812071456880f1243bc1080bfcb011f4cb0"
+      "cid": "QmVhVWJPjuiJndJ5BWGxY2kJxj3ox7Q8nLe8ZnWcfDgs4F",
+      "bytes": 2015368882,
+      "sha256": "9092b21a896d50af1beb3a7fc2807ffbf94b2d9bb64bd58ed7f7baa50a0d4d6b"
     },
     {
       "cid": "QmUfj6S1hiCgaZN49pJy4jfKFM7ZsmMv8L19T1Q8oy375u",
@@ -87,13 +87,13 @@
       "sha256": "2d94af65d2213bd094b6bfab9138427c1c9d24d1f0241d07dbdc1b47eab460cb"
     },
     {
-      "cid": "QmYDfDUeRUtqRco9ULnyicZGwUZseXgGoW8YyAMvydUZne",
-      "bytes": 1997141768,
-      "sha256": "e7f544eeb7c3873302ca59e225976082fcc584482c8b105850ac426e6f7c43af"
+      "cid": "QmeVGEivD1E1LyXiuaZCo8wUauLVNpS4bSvFeVBZbDkD3r",
+      "bytes": 1997706203,
+      "sha256": "97ceef4bcb75a67296efcb6ccfdb89ac2eb4353260564fc64efb04e57b5d0b0c"
     }
   ],
   "ipfs_hashes": [
-    "QmRFcTd6pWQypZKwduDEr86aMJepJ8w8wZLDBu6ACyHff7",
+    "QmaZaqrFiXLKTbijtd2kNFhtyUhV6y7KhEbG7t82pTKMr2",
     "QmdrKDzyj1TW6AhtFwPKhkAczhCpjZ5Q7iBRisZPrqu9J8",
     "QmbG9mR87PP5PQ5TrEKU4DquBTjyg3aZ5dGaiwEno4QiV1",
     "QmXvrimG4mdbfg1MD3gnHKrfBxSQXze7pm8DNU9NKFuyB1",
@@ -107,9 +107,9 @@
     "QmY9ntECb1HM2ywbFt2VqR3rTxVWYv38hHBRwsvuqMDwbG",
     "QmUybDUN1ykVVEEAL3qoX92UZhJrtntfHYSPXLk7HAznvA",
     "QmSe5dozwaSQEwo4NoNzotg8rAYkp4GdpafNrcTyzGqJnK",
-    "Qma1jau9AeCEjQR2zXF1VoKY54gehtai4P4BaDsGiEZNy4",
+    "QmVhVWJPjuiJndJ5BWGxY2kJxj3ox7Q8nLe8ZnWcfDgs4F",
     "QmUfj6S1hiCgaZN49pJy4jfKFM7ZsmMv8L19T1Q8oy375u",
-    "QmYDfDUeRUtqRco9ULnyicZGwUZseXgGoW8YyAMvydUZne"
+    "QmeVGEivD1E1LyXiuaZCo8wUauLVNpS4bSvFeVBZbDkD3r"
   ],
   "baseurl": "https://ipfs.io/ipfs/"
 }
