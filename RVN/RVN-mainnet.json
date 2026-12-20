@@ -1,15 +1,15 @@
 {
   "chain": "RVN",
   "mode": "mainnet",
-  "blocks": 4674477,
-  "blockhash": "0000000000038d1f27e27cdbe9aa7ac45585d3c9abe6d80ec91faa922271c6e3",
-  "updated": "2026-12-19T00:51:51Z",
-  "bytes": 34752086997,
+  "blocks": 4675900,
+  "blockhash": "00000000000e54f37d3ef24b8afdf6adced4cf39e52112f30cc35a4bdcd04486",
+  "updated": "2026-12-20T00:52:20Z",
+  "bytes": 34754848228,
   "parts": [
     {
-      "cid": "QmTqiSTG8r7oYGhwkrReuZE5hh7vu1DCK8jtRfzeANruKB",
-      "bytes": 2082732406,
-      "sha256": "5d728bae1a59c8675361646032d0be32f78ad4eba4bfe8711404586283d082de"
+      "cid": "QmUD6zXx6Hf2T724N7LJnsaJYSkcSfGW1BZqntoZiH7Zde",
+      "bytes": 2082731764,
+      "sha256": "402055bf8f2248d87f9ef488b98801046a2b5a7cc8b7ab95fc9f3445722764dc"
     },
     {
       "cid": "QmdrKDzyj1TW6AhtFwPKhkAczhCpjZ5Q7iBRisZPrqu9J8",
@@ -77,9 +77,9 @@
       "sha256": "d94c6aedf6641af1988051296efb20f875613f9fef789e19d2c59e00b999a9d1"
     },
     {
-      "cid": "QmaVai6kJ9vt36JqwBboJvvyegeeYUg85nJikPwm29dVL8",
-      "bytes": 2000554766,
-      "sha256": "7469979621e524a8ad3589290806c50c545fada015e47474712c6e0748d6dabd"
+      "cid": "QmeTzpeWVXRGFgomwMCQNCw6nGrqwvxyHrAWQUpcUJYsnX",
+      "bytes": 2002701390,
+      "sha256": "8fcd7791c063c10d5a5185dbfaea4df2ca5dbdb2a27e89a445c74606e2643d4f"
     },
     {
       "cid": "QmThGdGdNdP3aaJbnuBgdaYWynr6JMNwo42b2YVRUdb2g7",
@@ -87,18 +87,18 @@
       "sha256": "f3f4f886d94864d6529a9588fcbf8976a66412f0d05a459d6c75242ef558c493"
     },
     {
-      "cid": "QmaBNS3PWgKWY9UddzDqm5Q6QfE578PD8a3JgYHbwo4yio",
-      "bytes": 2000090096,
-      "sha256": "201dde3fc387be94cc12886408a9985ac08ba23fee5738c872a6743bfb3a0467"
+      "cid": "QmauCwuUJGDWNt2cXVztZrFpDgx3rZ2hLo8FkWqGFgCWUk",
+      "bytes": 2000297384,
+      "sha256": "60d18d76436a010ef62b39d7822150ce6dd094bcb630df17ca27ee12a3e856ba"
     },
     {
-      "cid": "QmPCfb2nZxXG6u28RCXtC85NtpVACy3mKFQW1XcKMMBWYd",
-      "bytes": 36787764,
-      "sha256": "bdb2c46b1ecf305c5e9763a2a35e8cc69cfea6779c722a99365017b5a31703ca"
+      "cid": "QmdezZrKQWTuPAW5awNnPEP6BstUjPgD5VSLT1k4F4AJnK",
+      "bytes": 37195725,
+      "sha256": "a4d4a3d0bca3b6a7931bf935d17b8d1af14eab94cf7d24e7f544ecb33059e5e5"
     }
   ],
   "ipfs_hashes": [
-    "QmTqiSTG8r7oYGhwkrReuZE5hh7vu1DCK8jtRfzeANruKB",
+    "QmUD6zXx6Hf2T724N7LJnsaJYSkcSfGW1BZqntoZiH7Zde",
     "QmdrKDzyj1TW6AhtFwPKhkAczhCpjZ5Q7iBRisZPrqu9J8",
     "QmbG9mR87PP5PQ5TrEKU4DquBTjyg3aZ5dGaiwEno4QiV1",
     "QmXvrimG4mdbfg1MD3gnHKrfBxSQXze7pm8DNU9NKFuyB1",
@@ -112,10 +112,10 @@
     "QmY9ntECb1HM2ywbFt2VqR3rTxVWYv38hHBRwsvuqMDwbG",
     "QmUybDUN1ykVVEEAL3qoX92UZhJrtntfHYSPXLk7HAznvA",
     "QmSe5dozwaSQEwo4NoNzotg8rAYkp4GdpafNrcTyzGqJnK",
-    "QmaVai6kJ9vt36JqwBboJvvyegeeYUg85nJikPwm29dVL8",
+    "QmeTzpeWVXRGFgomwMCQNCw6nGrqwvxyHrAWQUpcUJYsnX",
     "QmThGdGdNdP3aaJbnuBgdaYWynr6JMNwo42b2YVRUdb2g7",
-    "QmaBNS3PWgKWY9UddzDqm5Q6QfE578PD8a3JgYHbwo4yio",
-    "QmPCfb2nZxXG6u28RCXtC85NtpVACy3mKFQW1XcKMMBWYd"
+    "QmauCwuUJGDWNt2cXVztZrFpDgx3rZ2hLo8FkWqGFgCWUk",
+    "QmdezZrKQWTuPAW5awNnPEP6BstUjPgD5VSLT1k4F4AJnK"
   ],
   "baseurl": "https://ipfs.io/ipfs/"
 }
